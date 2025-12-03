@@ -1,0 +1,56 @@
+
+
+# Importación de los módulos creados durante el corte
+
+
+
+# --------------------------------------
+# Menú principal del parque
+# --------------------------------------
+def menu_principal():
+    while True:
+        print("\n=======================================")
+        print("        BIENVENIDOS A FUNLAND")
+        print("=======================================")
+        print("1. Confitería")
+        print("2. Registro de visitantes")
+        print("3. Concurso de adivinanzas")
+        print("4. Teatro FunLand")
+        print("5. Salir del parque")
+        print("=======================================")
+
+        try:
+            opcion = int(input("Seleccione una opción: "))
+        except ValueError:
+            print("Debe ingresar un número válido.")
+            continue
+
+        if opcion == 1:
+            print("\nAccediendo al módulo de Confitería...")
+            # TODO: llamar la función del menú de confitería
+            # Ejemplo: Confiteria.menu_confiteria(Confiteria.pedir_saldo())
+
+        elif opcion == 2:
+            print("\nAccediendo al registro de visitantes...")
+            # TODO: llamar la función principal del módulo de visitantes
+
+        elif opcion == 3:
+            print("\nAccediendo al concurso de adivinanzas...")
+            # TODO: llamar la función principal del módulo de concurso
+
+        elif opcion == 4:
+            print("\nAccediendo al teatro FunLand...")
+            # TODO: llamar la función principal del módulo de teatro
+
+        elif opcion == 5:
+            print("\nGracias por visitar FunLand. ¡Vuelva pronto!")
+            break
+
+        else:
+            print("Opción no válida. Intente nuevamente.")
+
+
+# --------------------------------------
+# Ejecución del programa principal
+# --------------------------------------
+
